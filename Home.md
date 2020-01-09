@@ -1,1 +1,1 @@
-Welcome to the AbbrtoOriginal wiki!
+도움말은 다음을 확인하세요 -> https://github.com/Aftermoon-dev/AbbrtoOriginal/wiki/Help-(%EB%8F%84%EC%9B%80%EB%A7%90)
